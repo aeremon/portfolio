@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arman's project portfolio showcasing web development and creative projects.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="app icon.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <title>Arman's Projects</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            border: none;
+            outline: none;
+        }
+
+        html {
+            font-size: 62.5%;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            width: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background: #0a0a23;
+            color: #00ffea;
+            font-family: 'Orbitron', sans-serif;
+            transition: background 0.5s ease, color 0.5s ease;
+            position: relative;
+        }
+
+        body.light-mode {
+            background: #e0e7ff;
+            color: #2d3436;
+        }
+
+        body.sepia-mode {
+            background: #f4ecd8;
+            color: #5c4b35;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0a0a23;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            transition: opacity 0.5s ease;
+        }
+
+        body.light-mode .loader { background: #e0e7ff; }
+        body.sepia-mode .loader { background: #f4ecd8; }
+
+        .loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .spinner {
+            width: 4rem;
+            height: 4rem;
+            border: 4px solid #ff007a;
+            border-top-color: transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        body.light-mode .spinner { border-color: #3b82f6; }
+        body.sepia-mode .spinner { border-color: #7c552f; }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1rem 3%;
+            background: rgba(10, 10, 35, 0.9);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0, 255, 234, 0.3);
+        }
+
+        body.light-mode header { background: rgba(255, 255, 255, 0.9); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); }
+        body.sepia-mode header { background: rgba(244, 236, 216, 0.9); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); }
+
+        .logo {
+            font-size: 2.8rem;
+            color: #ff007a;
+            font-weight: 700;
+            text-decoration: none;
+            text-shadow: 0 0 10px rgba(255, 0, 122, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        body.light-mode .logo { color: #3b82f6; text-shadow: none; }
+        body.sepia-mode .logo { color: #7c552f; text-shadow: none; }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        nav {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            z-index: 101;
+        }
+
+        nav a {
+            font-size: 1.6rem;
+            color: #00ffea;
+            font-weight: 500;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.1);
+            text-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+        }
+
+        body.light-mode nav a { color: #2d3436; background: rgba(0, 0, 0, 0.05); text-shadow: none; }
+        body.sepia-mode nav a { color: #5c4b35; background: rgba(0, 0, 0, 0.05); text-shadow: none; }
+
+        nav a.active, nav a:hover {
+            color: #ffffff;
+            background: #9b59b6;
+            box-shadow: 0 0 15px rgba(155, 89, 182, 0.5);
+        }
+
+        body.light-mode nav a.active, body.light-mode nav a:hover { background: #3b82f6; box-shadow: 0 0 15px rgba(59, 130, 246, 0.5); }
+        body.sepia-mode nav a.active, body.sepia-mode nav a:hover { background: #9a3412; box-shadow: 0 0 15px rgba(154, 52, 18, 0.5); }
+
+        .hamburger {
+            display: none;
+            font-size: 2.2rem;
+            cursor: pointer;
+            color: #ff007a;
+            transition: color 0.3s ease;
+            z-index: 102;
+        }
+
+        body.light-mode .hamburger { color: #3b82f6; }
+        body.sepia-mode .hamburger { color: #7c552f; }
+
+        .theme-toggle {
+            font-size: 2rem;
+            cursor: pointer;
+            color: #ff007a;
+            transition: color 0.3s ease;
+            z-index: 102;
+        }
+
+        body.light-mode .theme-toggle { color: #3b82f6; }
+        body.sepia-mode .theme-toggle { color: #7c552f; }
+
+        .theme-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background: rgba(10, 10, 35, 0.9);
+            border-radius: 8px;
+            padding: 0.8rem;
+            box-shadow: 0 5px 15px rgba(0, 255, 234, 0.3);
+            z-index: 101;
+        }
+
+        body.light-mode .theme-menu { background: rgba(255, 255, 255, 0.9); box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); }
+        body.sepia-mode .theme-menu { background: rgba(244, 236, 216, 0.9); box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); }
+
+        .theme-menu.active {
+            display: block;
+        }
+
+        .theme-menu button {
+            display: block;
+            background: none;
+            border: none;
+            color: #00ffea;
+            font-size: 1.4rem;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        body.light-mode .theme-menu button { color: #2d3436; }
+        body.sepia-mode .theme-menu button { color: #5c4b35; }
+
+        .theme-menu button:hover {
+            background: #ff007a;
+            color: #ffffff;
+        }
+
+        body.light-mode .theme-menu button:hover { background: #3b82f6; }
+        body.sepia-mode .theme-menu button:hover { background: #9a3412; }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 100;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-overlay.active {
+            display: block;
+        }
+
+        @media (max-width: 995px) {
+            nav {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: rgba(10, 10, 35, 0.95);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 2rem;
+                transition: opacity 0.3s ease, transform 0.3s ease;
+                transform: translateY(-100%);
+                opacity: 0;
+                z-index: 101;
+            }
+
+            nav.active {
+                display: flex;
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            body.light-mode nav { background: rgba(255, 255, 255, 0.95); }
+            body.sepia-mode nav { background: rgba(244, 236, 216, 0.95); }
+
+            nav a {
+                font-size: 2.2rem;
+                margin: 1.5rem 0;
+                padding: 1rem;
+                text-align: center;
+            }
+
+            .theme-menu {
+                position: static;
+                background: none;
+                box-shadow: none;
+                padding: 1rem 0;
+            }
+
+            .theme-menu.active {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .theme-menu button {
+                font-size: 1.8rem;
+            }
+
+            .hamburger {
+                display: block;
+            }
+        }
+
+        .carousel {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .carousel .list {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .carousel .list .item {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: none;
+            z-index: 0;
+        }
+
+        .carousel .list .item.active {
+            display: block;
+            z-index: 1;
+        }
+
+        .carousel .list .item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.8);
+        }
+
+        .carousel .list .item .overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            color: #ffffff;
+            text-align: center;
+            font-size: 2rem;
+            background: rgba(10, 10, 35, 0.9);
+            padding: 2rem;
+            border-radius: 10px;
+            opacity: 0;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            text-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+        }
+
+        body.light-mode .carousel .list .item .overlay { background: rgba(255, 255, 255, 0.9); color: #2d3436; text-shadow: none; }
+        body.sepia-mode .carousel .list .item .overlay { background: rgba(244, 236, 216, 0.9); color: #5c4b35; text-shadow: none; }
+
+        .carousel .list .item a:hover .overlay {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.05); }
+        }
+
+        .carousel .list .item .content {
+            position: absolute;
+            top: 20%;
+            width: 90%;
+            max-width: 1140px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding-right: 20%;
+            color: #ffffff;
+            text-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        body.light-mode .carousel .list .item .content { color: #2d3436; text-shadow: none; }
+        body.sepia-mode .carousel .list .item .content { color: #5c4b35; text-shadow: none; }
+
+        .carousel .list .item.active .content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .carousel .list .item .content .author {
+            font-size: 1.6rem;
+            font-weight: bold;
+            letter-spacing: 5px;
+            margin-bottom: 1rem;
+        }
+
+        .carousel .list .item .content .title {
+            font-size: 6rem;
+            font-weight: bold;
+            line-height: 1.2;
+            color: #f1683a;
+            position: relative;
+        }
+
+        body.light-mode .carousel .list .item .content .title { color: #3b82f6; }
+        body.sepia-mode .carousel .list .item .content .title { color: #7c552f; }
+
+        .carousel .list .item .content .title.glitch::before,
+        .carousel .list .item .content .title.glitch::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .carousel .list .item .content .title.glitch::before {
+            color: #ff007a;
+            animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both infinite;
+            clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
+        }
+
+        body.light-mode .carousel .list .item .content .title.glitch::before { color: #3b82f6; }
+        body.sepia-mode .carousel .list .item .content .title.glitch::before { color: #9a3412; }
+
+        .carousel .list .item .content .title.glitch::after {
+            color: #00ffea;
+            animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) reverse both infinite;
+            clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
+        }
+
+        body.light-mode .carousel .list .item .content .title.glitch::after { color: #10b981; }
+        body.sepia-mode .carousel .list .item .content .title.glitch::after { color: #d97706; }
+
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+
+        .thumbnails {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 1rem;
+            z-index: 10;
+        }
+
+        .thumbnails .thumbnail-item {
+            width: 15rem;
+            height: 10rem;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            border: 2px solid #ff007a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        body.light-mode .thumbnails .thumbnail-item { border-color: #3b82f6; }
+        body.sepia-mode .thumbnails .thumbnail-item { border-color: #7c552f; }
+
+        .thumbnails .thumbnail-item:hover,
+        .thumbnails .thumbnail-item.active {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .thumbnails .thumbnail-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .arrows {
+            position: absolute;
+            top: 80%;
+            right: 5%;
+            display: flex;
+            gap: 1rem;
+            z-index: 10;
+        }
+
+        .arrows button {
+            width: 4rem;
+            height: 4rem;
+            border-radius: 50%;
+            background: #ff007a;
+            border: none;
+            color: #ffffff;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.6rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(255, 0, 122, 0.5);
+        }
+
+        body.light-mode .arrows button { background: #3b82f6; box-shadow: 0 0 10px rgba(59, 130, 246, 0.5); }
+        body.sepia-mode .arrows button { background: #7c552f; box-shadow: 0 0 10px rgba(124, 85, 47, 0.5); }
+
+        .arrows button:hover {
+            background: #f8db33;
+            color: #000000;
+            box-shadow: 0 0 15px rgba(248, 219, 51, 0.5);
+        }
+
+        body.light-mode .arrows button:hover { background: #f97316; box-shadow: 0 0 15px rgba(249, 115, 22, 0.5); }
+        body.sepia-mode .arrows button:hover { background: #d97706; box-shadow: 0 0 15px rgba(217, 119, 6, 0.5); }
+
+        @media (max-width: 768px) {
+            .carousel .list .item .content {
+                padding-right: 10%;
+            }
+
+            .carousel .list .item .content .title {
+                font-size: 3rem;
+            }
+
+            .carousel .list .item .content .author {
+                font-size: 1.4rem;
+            }
+
+            .carousel .list .item .overlay {
+                font-size: 1.6rem;
+                padding: 1.5rem;
+            }
+
+            .thumbnails {
+                display: none;
+            }
+
+            .arrows {
+                right: 3%;
+                top: 85%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .carousel .list .item .content {
+                padding-right: 5%;
+            }
+
+            .carousel .list .item .content .title {
+                font-size: 2.4rem;
+            }
+
+            .carousel .list .item .content .author {
+                font-size: 1.2rem;
+            }
+
+            .carousel .list .item .overlay {
+                font-size: 1.4rem;
+                padding: 1rem;
+            }
+
+            .arrows button {
+                width: 3.5rem;
+                height: 3.5rem;
+                font-size: 1.4rem;
+            }
+        }
+
+        nav a:focus, .arrows button:focus, .thumbnails .thumbnail-item:focus {
+            outline: 2px solid #ff007a;
+            outline-offset: 2px;
+        }
+
+        body.light-mode :focus { outline-color: #3b82f6; }
+        body.sepia-mode :focus { outline-color: #7c552f; }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="spinner"></div>
+    </div>
+    <div id="particles-js"></div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+    <header role="banner">
+        <a href="index.html" class="logo" aria-label="Arman's Portfolio">Arman</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="artwork.html">Artworks</a>
+            <a href="project.html" class="active">Projects</a>
+            <a href="contacts.html">Contact</a>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-adjust theme-toggle" id="theme-toggle" aria-label="Toggle theme menu"></i>
+            <div class="theme-menu" id="theme-menu">
+                <button data-theme="default">Default</button>
+                <button data-theme="light">Light</button>
+                <button data-theme="sepia">Sepia</button>
+            </div>
+            <i class="fas fa-bars hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"></i>
+        </div>
+    </header>
+    <main>
+        <div class="carousel" role="region" aria-label="Project carousel">
+            <div class="list">
+                <div class="item active">
+                    <a href="https://abc-gardenn.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="abc-garden.jpg" alt="ABC Garden project" loading="lazy">
+                        <div class="overlay">Click to access ABC Garden</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 1</div>
+                        <div class="title glitch" data-text="ABC Garden">ABC Garden</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://math-guru.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="math-guru.jpg" alt="Math Guru project" loading="lazy">
+                        <div class="overlay">Click to access Math Guru</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 2</div>
+                        <div class="title glitch" data-text="Math Guru">Math Guru</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://multiply-mate.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="multiply-mate.jpg" alt="Multiply Mate project" loading="lazy">
+                        <div class="overlay">Click to access Multiply Mate</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 3</div>
+                        <div class="title glitch" data-text="Multiply Mate">Multiply Mate</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://bio-quizzed.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="bio-quizzed.jpg" alt="Bio Quizzed project" loading="lazy">
+                        <div class="overlay">Click to access Bio Quizzed</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 4</div>
+                        <div class="title glitch" data-text="Bio Quizzed">Bio Quizzed</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://word-huntt.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="word-hunt.jpg" alt="Word Hunt project" loading="lazy">
+                        <div class="overlay">Click to access Word Hunt</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 5</div>
+                        <div class="title glitch" data-text="Word Hunt">Word Hunt</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://recall-race.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="recall-race.jpg" alt="Recall Race project" loading="lazy">
+                        <div class="overlay">Click to access Recall Race</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 6</div>
+                        <div class="title glitch" data-text="Recall Race">Recall Race</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://tile-shuffle.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="tile-shuffle.jpg" alt="Tile Shuffle project" loading="lazy">
+                        <div class="overlay">Click to access Tile Shuffle</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 7</div>
+                        <div class="title glitch" data-text="Tile Shuffle">Tile Shuffle</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://word-scrambleee.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="word-scramble.jpg" alt="Word Scramble project" loading="lazy">
+                        <div class="overlay">Click to access Word Scramble</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 8</div>
+                        <div class="title glitch" data-text="Word Scramble">Word Scramble</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://riddlerush.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="riddlerush.png" alt="RiddleRush project" loading="lazy">
+                        <div class="overlay">Click to access RiddleRush</div>
+                    </a>
+                    <div class="content">
+                        <div class="author">PROJECT 9</div>
+                        <div class="title glitch" data-text="RiddleRush">RiddleRush</div>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbnails" role="navigation" aria-label="Carousel thumbnails">
+                <div class="thumbnail-item active" data-index="0">
+                    <img src="abc-garden.jpg" alt="ABC Garden thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="1">
+                    <img src="math-guru.jpg" alt="Math Guru thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="2">
+                    <img src="multiply-mate.jpg" alt="Multiply Mate thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="3">
+                    <img src="bio-quizzed.jpg" alt="Bio Quizzed thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="4">
+                    <img src="word-hunt.jpg" alt="Word Hunt thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="5">
+                    <img src="recall-race.jpg" alt="Recall Race thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="6">
+                    <img src="tile shuffle.jpg" alt="Tile Shuffle thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="7">
+                    <img src="word-scramble.jpg" alt="Word Scramble thumbnail" loading="lazy">
+                </div>
+                <div class="thumbnail-item" data-index="8">
+                    <img src="riddlerush.png" alt="RiddleRush thumbnail" loading="lazy">
+                </div>
+            </div>
+            <div class="arrows">
+                <button id="prev" aria-label="Previous project"><</button>
+                <button id="next" aria-label="Next project">></button>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Particles.js
+            particlesJS('particles-js', {
+                particles: {
+                    number: { value: 80, density: { enable: true, value_area: 800 } },
+                    color: { value: '#ff007a' },
+                    shape: { type: 'circle' },
+                    opacity: { value: 0.5, random: true },
+                    size: { value: 3, random: true },
+                    line_linked: { enable: true, distance: 150, color: '#00ffea', opacity: 0.4, width: 1 },
+                    move: { enable: true, speed: 2, direction: 'none', random: false }
+                },
+                interactivity: {
+                    detect_on: 'canvas',
+                    events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: true, mode: 'push' } },
+                    modes: { repulse: { distance: 100 }, push: { particles_nb: 4 } }
+                }
+            });
+
+            // Load saved theme
+            const savedTheme = localStorage.getItem('theme') || 'default';
+            document.body.classList.add(`${savedTheme}-mode`);
+
+            // Hide loader
+            setTimeout(() => {
+                const loader = document.querySelector('.loader');
+                if (loader) loader.classList.add('hidden');
+            }, 800);
+
+            // Navigation and theme menu
+            const nav = document.querySelector('nav');
+            const hamburger = document.getElementById('hamburger');
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeMenu = document.getElementById('theme-menu');
+            const navOverlay = document.getElementById('nav-overlay');
+
+            function closeAllMenus() {
+                if (nav) {
+                    nav.classList.remove('active');
+                    if (hamburger) {
+                        hamburger.classList.add('fa-bars');
+                        hamburger.classList.remove('fa-times');
+                        hamburger.setAttribute('aria-expanded', 'false');
+                    }
+                }
+                if (themeMenu) themeMenu.classList.remove('active');
+                if (navOverlay) navOverlay.classList.remove('active');
+            }
+
+            if (hamburger && nav && navOverlay) {
+                hamburger.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    const isNavActive = nav.classList.contains('active');
+                    nav.classList.toggle('active', !isNavActive);
+                    navOverlay.classList.toggle('active', !isNavActive);
+                    hamburger.classList.toggle('fa-bars', isNavActive);
+                    hamburger.classList.toggle('fa-times', !isNavActive);
+                    hamburger.setAttribute('aria-expanded', !isNavActive);
+                    if (themeMenu) themeMenu.classList.remove('active');
+                });
+            } else {
+                console.warn('Navigation elements not found');
+            }
+
+            if (themeToggle && themeMenu && navOverlay) {
+                themeToggle.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    const isThemeMenuActive = themeMenu.classList.contains('active');
+                    themeMenu.classList.toggle('active', !isThemeMenuActive);
+                    navOverlay.classList.toggle('active', !isThemeMenuActive);
+                    if (nav) {
+                        nav.classList.remove('active');
+                        if (hamburger) {
+                            hamburger.classList.add('fa-bars');
+                            hamburger.classList.remove('fa-times');
+                            hamburger.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+                });
+            } else {
+                console.warn('Theme toggle elements not found');
+            }
+
+            if (navOverlay) {
+                ['click', 'touchstart'].forEach(eventType => {
+                    navOverlay.addEventListener(eventType, (event) => {
+                        event.stopPropagation();
+                        closeAllMenus();
+                    });
+                });
+            }
+
+            if (nav) {
+                nav.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                });
+                nav.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', closeAllMenus);
+                });
+            }
+
+            if (themeMenu) {
+                themeMenu.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                });
+
+                themeMenu.querySelectorAll('button').forEach(button => {
+                    button.addEventListener('click', () => {
+                        const theme = button.getAttribute('data-theme');
+                        document.body.classList.remove('default-mode', 'light-mode', 'sepia-mode');
+                        document.body.classList.add(`${theme}-mode`);
+                        localStorage.setItem('theme', theme);
+                        closeAllMenus();
+                    });
+                });
+            }
+
+            document.addEventListener('click', (event) => {
+                if (!nav?.contains(event.target) && !hamburger?.contains(event.target) && !themeToggle?.contains(event.target) && !themeMenu?.contains(event.target)) {
+                    closeAllMenus();
+                }
+            });
+
+            document.addEventListener('touchstart', (event) => {
+                if (!nav?.contains(event.target) && !hamburger?.contains(event.target) && !themeToggle?.contains(event.target) && !themeMenu?.contains(event.target)) {
+                    closeAllMenus();
+                }
+            });
+
+            // Carousel
+            const carousel = document.querySelector('.carousel');
+            const items = document.querySelectorAll('.carousel .list .item');
+            const thumbnails = document.querySelectorAll('.thumbnails .thumbnail-item');
+            const prevBtn = document.getElementById('prev');
+            const nextBtn = document.getElementById('next');
+            let currentIndex = 0;
+            let isAnimating = false;
+
+            function resetSlides() {
+                items.forEach((item, i) => {
+                    item.style.display = i === currentIndex ? 'block' : 'none';
+                    item.style.zIndex = i === currentIndex ? 1 : 0;
+                    item.style.transform = 'translateX(0)';
+                });
+            }
+
+            function showSlide(index) {
+                if (isAnimating || index === currentIndex) return;
+                isAnimating = true;
+                console.log(`Showing slide ${index + 1}`);
+
+                const newIndex = (index + items.length) % items.length;
+
+                // Hide all slides except the new one
+                items.forEach((item, i) => {
+                    item.classList.remove('active');
+                    item.style.display = i === newIndex ? 'block' : 'none';
+                    item.style.zIndex = i === newIndex ? 1 : 0;
+                });
+
+                // Animate the new slide
+                items[newIndex].classList.add('active');
+                gsap.fromTo(items[newIndex].querySelector('.content'), 
+                    { opacity: 0, y: 30 }, 
+                    { 
+                        opacity: 1, 
+                        y: 0, 
+                        duration: 0.8, 
+                        ease: 'power2.out', 
+                        delay: 0.2,
+                        onComplete: () => {
+                            currentIndex = newIndex;
+                            thumbnails.forEach((thumb, i) => {
+                                thumb.classList.toggle('active', i === currentIndex);
+                            });
+                            isAnimating = false;
+                            console.log(`Completed slide ${currentIndex + 1}`);
+                        }
+                    }
+                );
+            }
+
+            if (nextBtn && prevBtn) {
+                nextBtn.addEventListener('click', () => {
+                    showSlide((currentIndex + 1) % items.length);
+                });
+                prevBtn.addEventListener('click', () => {
+                    showSlide((currentIndex - 1 + items.length) % items.length);
+                });
+            } else {
+                console.warn('Carousel buttons not found');
+            }
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', () => {
+                    const index = parseInt(thumb.getAttribute('data-index'));
+                    showSlide(index);
+                });
+            });
+
+            // Keyboard navigation
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') showSlide((currentIndex + 1) % items.length);
+                if (e.key === 'ArrowLeft') showSlide((currentIndex - 1 + items.length) % items.length);
+            });
+
+            // Initial setup
+            resetSlides();
+            showSlide(0);
+        });
+    </script>
+</body>
+</html>

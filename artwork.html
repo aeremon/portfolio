@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Arman's artwork collection, featuring sketches of iconic characters and creative designs.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="app icon.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    
+    <title>Artworks</title>
+</head>
+<body>
+    <div class="loader">
+        <div class="spinner"></div>
+    </div>
+    <div id="particles-js"></div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+    <header role="banner">
+        <a href="index.html" class="logo" aria-label="Arman's Portfolio">Arman</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="artwork.html" class="active">Artworks</a>
+            <a href="project.html">Projects</a>
+            <a href="contacts.html">Contact</a>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-adjust theme-toggle" id="theme-toggle" aria-label="Toggle theme menu"></i>
+            <div class="theme-menu" id="theme-menu">
+                <button data-theme="default">Default</button>
+                <button data-theme="light">Light</button>
+                <button data-theme="sepia">Sepia</button>
+            </div>
+            <i class="fas fa-bars hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"></i>
+        </div>
+    </header>
+    <main>
+        <div class="carousel" role="region" aria-label="Artwork carousel">
+            <div class="list">
+                <div class="item" data-index="0">
+                    <img src="img1.jpg" alt="Doraemon sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 1</div>
+                        <div class="title glitch" data-text="Doraemon">Doraemon</div>
+                        <div class="des">A beloved robotic cat from the future, Doraemon uses his high-tech gadgets to help Nobita in this vibrant sketch capturing his playful charm.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="1">
+                    <img src="img2.jpg" alt="Spider-Man sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 2</div>
+                        <div class="title glitch" data-text="Spider-Man">Spider-Man</div>
+                        <div class="des">Swinging through the city, this dynamic Spider-Man sketch showcases his agility and iconic web-slinging pose from Marvel Comics.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="2">
+                    <img src="img3.jpg" alt="Hunter X Hunter sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 3</div>
+                        <div class="title glitch" data-text="Hunter X Hunter">Hunter X Hunter</div>
+                        <div class="des">This intricate sketch captures the adventurous spirit of the Hunter X Hunter series, highlighting its diverse characters and thrilling narrative.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="3">
+                    <img src="img4.jpg" alt="Jujutsu Kaisen sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 4</div>
+                        <div class="title glitch" data-text="Jujutsu Kaisen">Jujutsu Kaisen</div>
+                        <div class="des">A striking depiction of Jujutsu Kaisen’s dark fantasy world, this sketch emphasizes the intense energy of its sorcerers battling cursed spirits.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="4">
+                    <img src="img5.jpg" alt="Joker sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 5</div>
+                        <div class="title glitch" data-text="Joker">Joker</div>
+                        <div class="des">The chaotic essence of Batman’s notorious villain shines in this chilling sketch, capturing the Joker’s maniacal grin and unpredictable nature.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="5">
+                    <img src="img6.jpg" alt="Jujutsu Kaisen Trio sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 6</div>
+                        <div class="title glitch" data-text="Jujutsu Kaisen Trio">Jujutsu Kaisen Trio</div>
+                        <div class="des">Featuring Yuji Itadori, Megumi Fushiguro, and Nobara Kugisaki, this sketch highlights the camaraderie and strength of Jujutsu Kaisen’s core trio.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="6">
+                    <img src="img7.jpg" alt="Ash & Pikachu sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 7</div>
+                        <div class="title glitch" data-text="Ash & Pikachu">Ash & Pikachu</div>
+                        <div class="des">This heartwarming sketch captures the unbreakable bond between Pokémon trainer Ash Ketchum and his loyal partner Pikachu.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="7">
+                    <img src="img8.jpg" alt="Shinchan sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 8</div>
+                        <div class="title glitch" data-text="Shinchan">Shinchan</div>
+                        <div class="des">Shinchan’s mischievous antics come to life in this playful sketch, showcasing his cheeky personality from the beloved Japanese series.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="8">
+                    <img src="img9.jpg" alt="Manga sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 9</div>
+                        <div class="title glitch" data-text="Manga">Manga</div>
+                        <div class="des">A vibrant tribute to the art of manga, this sketch celebrates the dynamic storytelling and expressive style of Japanese comics.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="9">
+                    <img src="img10.jpg" alt="Spider-Man sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 10</div>
+                        <div class="title glitch" data-text="Spider-Man">Spider-Man</div>
+                        <div class="des">Another stunning portrayal of Spider-Man, this sketch emphasizes his acrobatic prowess and heroic spirit in a bold, dynamic pose.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="10">
+                    <img src="img11.jpg" alt="Person Who Forgot to Smile sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 11</div>
+                        <div class="title glitch" data-text="Person Who Forgot to Smile">Person Who Forgot to Smile</div>
+                        <div class="des">This emotive sketch portrays a melancholic figure, capturing the quiet depth of someone lost in thought or sorrow.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="11">
+                    <img src="img12.jpg" alt="Skeleton with Phone sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 12</div>
+                        <div class="title glitch" data-text="Skeleton with Phone">Skeleton with Phone</div>
+                        <div class="des">A whimsical take on modern life, this sketch humorously depicts a skeleton engrossed in their smartphone.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="12">
+                    <img src="img13.jpg" alt="Statue of God sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 13</div>
+                        <div class="title glitch" data-text="Statue of God">Statue of God</div>
+                        <div class="des">Inspired by Solo Leveling, this majestic sketch portrays a divine statue exuding power and mystery from the series’ epic world.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="13">
+                    <img src="img14.jpg" alt="Donald Duck sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 14</div>
+                        <div class="title glitch" data-text="Donald Duck">Donald Duck</div>
+                        <div class="des">This lively sketch captures Donald Duck’s iconic temper and charm, a timeless Disney character in a classic pose.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="14">
+                    <img src="img15.jpg" alt="Kakashi Hatake sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 15</div>
+                        <div class="title glitch" data-text="Kakashi Hatake">Kakashi Hatake</div>
+                        <div class="des">The enigmatic ninja from Naruto, this sketch highlights Kakashi’s cool demeanor and signature Sharingan eye.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="15">
+                    <img src="img16.jpg" alt="Cartoon Ghost sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 16</div>
+                        <div class="title glitch" data-text="Cartoon Ghost">Cartoon Ghost</div>
+                        <div class="des">A playful and spooky cartoon ghost, this sketch brings a fun, lighthearted vibe with its whimsical design.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="16">
+                    <img src="img17.jpg" alt="Pikachu sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 17</div>
+                        <div class="title glitch" data-text="Pikachu">Pikachu</div>
+                        <div class="des">The adorable Pokémon mascot, this sketch captures Pikachu’s electric energy and irresistible cuteness.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="17">
+                    <img src="img18.jpg" alt="Bhabhi sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 18</div>
+                        <div class="title glitch" data-text="Bhabhi">Bhabhi</div>
+                        <div class="des">A heartfelt portrait of my grandmother, this sketch radiates warmth, wisdom, and familial love through intricate details.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="18">
+                    <img src="img19.jpg" alt="Killua Zoldyck sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 19</div>
+                        <div class="title glitch" data-text="Killua Zoldyck">Killua Zoldyck</div>
+                        <div class="des">This sketch of Killua from Hunter X Hunter captures his confident smirk and lightning-fast assassin skills.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="19">
+                    <img src="img20.jpg" alt="Zenitsu Agatsuma sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 20</div>
+                        <div class="title glitch" data-text="Zenitsu Agatsuma">Zenitsu Agatsuma</div>
+                        <div class="des">From Demon Slayer, this sketch portrays Zenitsu’s nervous yet powerful persona, with a focus on his lightning abilities.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="20">
+                    <img src="img21.jpg" alt="Gojo Satoru sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 21</div>
+                        <div class="title glitch" data-text="Gojo Satoru">Gojo Satoru</div>
+                        <div class="des">The charismatic sorcerer from Jujutsu Kaisen, this sketch showcases Gojo’s confident aura and limitless power.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="21">
+                    <img src="img22.jpg" alt="Albert Einstein sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 22</div>
+                        <div class="title glitch" data-text="Albert Einstein">Albert Einstein</div>
+                        <div class="des">This sketch captures the genius physicist’s thoughtful expression, reflecting his groundbreaking contributions to science.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="22">
+                    <img src="img23.jpg" alt="Mysterious Man sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 23</div>
+                        <div class="title glitch" data-text="Mysterious Man">Mysterious Man</div>
+                        <div class="des">A contemplative portrait of an unnamed man, this sketch conveys depth and intrigue through its detailed shading.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="23">
+                    <img src="img24.jpg" alt="Sardar Vallabhbhai Patel sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 24</div>
+                        <div class="title glitch" data-text="Sardar Vallabhbhai Patel">Sardar Vallabhbhai Patel</div>
+                        <div class="des">This powerful sketch honors India’s Iron Man, depicting his resolute expression and leadership in unifying the nation.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="24">
+                    <img src="img25.jpg" alt="Swami Vivekananda sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 25</div>
+                        <div class="title glitch" data-text="Swami Vivekananda">Swami Vivekananda</div>
+                        <div class="des">A vibrant portrait of the spiritual leader, this sketch captures his inspiring presence and philosophical wisdom.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="25">
+                    <img src="img26.jpg" alt="Killua Zoldyck sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 26</div>
+                        <div class="title glitch" data-text="Killua Zoldyck">Killua Zoldyck</div>
+                        <div class="des">Another stunning depiction of Killua, this sketch emphasizes his electrifying energy and complex personality from Hunter X Hunter.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="26">
+                    <img src="img27.jpg" alt="Charlie Chaplin sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 27</div>
+                        <div class="title glitch" data-text="Charlie Chaplin">Charlie Chaplin</div>
+                        <div class="des">This sketch of the legendary comedian captures the Tramp’s iconic charm and silent film-era humor.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="27">
+                    <img src="img28.jpg" alt="Daksh sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 28</div>
+                        <div class="title glitch" data-text="Daksh">Daksh</div>
+                        <div class="des">A tender portrait of a young child, this sketch radiates innocence and curiosity through its delicate details.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="28">
+                    <img src="img29.jpg" alt="Mr. Bean sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 29</div>
+                        <div class="title glitch" data-text="Mr. Bean">Mr. Bean</div>
+                        <div class="des">This playful sketch captures Mr. Bean’s quirky humor and expressive face, a nod to his comedic legacy.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="29">
+                    <img src="img30.jpg" alt="Jack Sparrow sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 30</div>
+                        <div class="title glitch" data-text="Jack Sparrow">Jack Sparrow</div>
+                        <div class="des">The eccentric pirate from Pirates of the Caribbean, this sketch highlights Jack Sparrow’s sly grin and adventurous spirit.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="30">
+                    <img src="img31.jpg" alt="Mahatma Gandhi sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 31</div>
+                        <div class="title glitch" data-text="Mahatma Gandhi">Mahatma Gandhi</div>
+                        <div class="des">This serene sketch of Gandhi reflects his philosophy of non-violence and his pivotal role in India’s independence.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="31">
+                    <img src="img32.jpg" alt="Sukuna sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 32</div>
+                        <div class="title glitch" data-text="Sukuna">Sukuna</div>
+                        <div class="des">The King of Curses from Jujutsu Kaisen, this sketch captures Sukuna’s menacing aura and dark power.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="32">
+                    <img src="img33.jpg" alt="Eren Yeager sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 33</div>
+                        <div class="title glitch" data-text="Eren Yeager">Eren Yeager</div>
+                        <div class="des">From Attack on Titan, this sketch portrays Eren’s intense determination and complex journey as a titan shifter.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="33">
+                    <img src="img34.jpg" alt="Kakashi Hatake sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 34</div>
+                        <div class="title glitch" data-text="Kakashi Hatake">Kakashi Hatake</div>
+                        <div class="des">Another dynamic portrayal of Naruto’s Kakashi, this sketch emphasizes his strategic brilliance and calm demeanor.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="34">
+                    <img src="img35.jpg" alt="Thomas Shelby sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 35</div>
+                        <div class="title glitch" data-text="Thomas Shelby">Thomas Shelby</div>
+                        <div class="des">The cunning leader from Peaky Blinders, this sketch captures Thomas Shelby’s sharp gaze and commanding presence.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="35">
+                    <img src="img36.jpg" alt="Naruto Uzumaki sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 36</div>
+                        <div class="title glitch" data-text="Naruto Uzumaki">Naruto Uzumaki</div>
+                        <div class="des">The spirited ninja from Naruto, this sketch showcases Naruto’s determination and iconic whisker-like marks.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="36">
+                    <img src="img37.jpg" alt="Shinchan sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 37</div>
+                        <div class="title glitch" data-text="Shinchan">Shinchan</div>
+                        <div class="des">Another lively sketch of Shinchan, capturing his humorous and mischievous personality in vibrant detail.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="37">
+                    <img src="img38.jpg" alt="Card Tattoo sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 38</div>
+                        <div class="title glitch" data-text="Card Tattoo">Card Tattoo</div>
+                        <div class="des">A creative tattoo design featuring playing cards, this sketch blends bold lines with intricate patterns for a striking effect.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="38">
+                    <img src="img39.jpg" alt="APJ Abdul Kalam sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 39</div>
+                        <div class="title glitch" data-text="APJ Abdul Kalam">APJ Abdul Kalam</div>
+                        <div class="des">This inspiring sketch of India’s beloved scientist and president captures his visionary spirit and dedication to education.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="39">
+                    <img src="img40.jpg" alt="Tony Stark sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 40</div>
+                        <div class="title glitch" data-text="Tony Stark">Tony Stark</div>
+                        <div class="des">The genius behind Iron Man, this sketch portrays Tony Stark’s confident smirk and innovative brilliance.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="40">
+                    <img src="img41.jpg" alt="Vespa Scooter sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 41</div>
+                        <div class="title glitch" data-text="Vespa Scooter">Vespa Scooter</div>
+                        <div class="des">A sleek sketch of the iconic Vespa scooter, capturing its vintage charm and timeless Italian design.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="41">
+                    <img src="img42.jpg" alt="Skull and Owl Tattoo sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 42</div>
+                        <div class="title glitch" data-text="Skull and Owl Tattoo">Skull and Owl Tattoo</div>
+                        <div class="des">This bold tattoo design combines a skull and owl, symbolizing wisdom and mortality in a striking artistic blend.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="42">
+                    <img src="img43.jpg" alt="Spider-Man sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 43</div>
+                        <div class="title glitch" data-text="Spider-Man">Spider-Man</div>
+                        <div class="des">A third vibrant depiction of Spider-Man, this sketch highlights his web-slinging action and heroic essence.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="43">
+                    <img src="img44.jpg" alt="Skull sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 44</div>
+                        <div class="title glitch" data-text="Skull">Skull</div>
+                        <div class="des">A hauntingly detailed skull sketch, showcasing intricate linework and a dark, gothic aesthetic.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="44">
+                    <img src="img45.jpg" alt="Boy sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 45</div>
+                        <div class="title glitch" data-text="Boy">Boy</div>
+                        <div class="des">This expressive sketch of a young boy captures a moment of quiet contemplation with delicate shading.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="45">
+                    <img src="img46.jpg" alt="Swan sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 46</div>
+                        <div class="title glitch" data-text="Swan">Swan</div>
+                        <div class="des">A graceful sketch of a swan, symbolizing elegance and serenity with its flowing lines and serene pose.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="46">
+                    <img src="img47.jpg" alt="Ghost Mask - Simon Riley sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 47</div>
+                        <div class="title glitch" data-text="Ghost Mask - Simon Riley">Ghost Mask - Simon Riley</div>
+                        <div class="des">This intense sketch of Simon “Ghost” Riley’s iconic mask from Call of Duty captures his mysterious and tactical persona.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="47">
+                    <img src="img48.jpg" alt="Nature Painting sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 48</div>
+                        <div class="title glitch" data-text="Nature Painting">Nature Painting</div>
+                        <div class="des">A breathtaking sketch of a natural landscape, capturing the serene beauty of forests and mountains in vivid detail.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="48">
+                    <img src="img49.jpg" alt="Cristiano Ronaldo sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 49</div>
+                        <div class="title glitch" data-text="Cristiano Ronaldo">Cristiano Ronaldo</div>
+                        <div class="des">This dynamic sketch of the football legend captures Ronaldo’s intensity and athletic prowess on the field.</div>
+                    </div>
+                </div>
+                <div class="item" data-index="49">
+                    <img src="img50.jpg" alt="Subhash Chandra Bose sketch" loading="lazy">
+                    <div class="content">
+                        <div class="author">Sketch 50</div>
+                        <div class="title glitch" data-text="Subhash Chandra Bose">Subhash Chandra Bose</div>
+                        <div class="des">A powerful tribute to Netaji, this sketch portrays his fierce determination and leadership in India’s freedom struggle.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="thumbnail">
+                <div class="thumbnail-item" data-index="0">
+                    <img src="img1.jpg" alt="Doraemon thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Doraemon</div>
+                        <div class="des">Cartoon</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="1">
+                    <img src="img2.jpg" alt="Spider-Man thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Spider-Man</div>
+                        <div class="des">Superhero</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="2">
+                    <img src="img3.jpg" alt="Hunter X Hunter thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Hunter X Hunter</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="3">
+                    <img src="img4.jpg" alt="Jujutsu Kaisen thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Jujutsu Kaisen</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="4">
+                    <img src="img5.jpg" alt="Joker thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Joker</div>
+                        <div class="des">Villain</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="5">
+                    <img src="img6.jpg" alt="Jujutsu Kaisen Trio thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Jujutsu Kaisen Trio</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="6">
+                    <img src="img7.jpg" alt="Ash & Pikachu thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Ash & Pikachu</div>
+                        <div class="des">Pokémon</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="7">
+                    <img src="img8.jpg" alt="Shinchan thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Shinchan</div>
+                        <div class="des">Cartoon</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="8">
+                    <img src="img9.jpg" alt="Manga thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Manga</div>
+                        <div class="des">Art Style</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="9">
+                    <img src="img10.jpg" alt="Spider-Man thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Spider-Man</div>
+                        <div class="des">Superhero</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="10">
+                    <img src="img11.jpg" alt="Person Who Forgot to Smile thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Person Who Forgot to Smile</div>
+                        <div class="des">Portrait</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="11">
+                    <img src="img12.jpg" alt="Skeleton with Phone thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Skeleton with Phone</div>
+                        <div class="des">Humor</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="12">
+                    <img src="img13.jpg" alt="Statue of God thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Statue of God</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="13">
+                    <img src="img14.jpg" alt="Donald Duck thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Donald Duck</div>
+                        <div class="des">Disney</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="14">
+                    <img src="img15.jpg" alt="Kakashi Hatake thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Kakashi Hatake</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="15">
+                    <img src="img16.jpg" alt="Cartoon Ghost thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Cartoon Ghost</div>
+                        <div class="des">Fun</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="16">
+                    <img src="img17.jpg" alt="Pikachu thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Pikachu</div>
+                        <div class="des">Pokémon</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="17">
+                    <img src="img18.jpg" alt="Bhabhi thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Bhabhi</div>
+                        <div class="des">Portrait</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="18">
+                    <img src="img19.jpg" alt="Killua Zoldyck thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Killua Zoldyck</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="19">
+                    <img src="img20.jpg" alt="Zenitsu Agatsuma thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Zenitsu Agatsuma</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="20">
+                    <img src="img21.jpg" alt="Gojo Satoru thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Gojo Satoru</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="21">
+                    <img src="img22.jpg" alt="Albert Einstein thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Albert Einstein</div>
+                        <div class="des">Scientist</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="22">
+                    <img src="img23.jpg" alt="Mysterious Man thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Mysterious Man</div>
+                        <div class="des">Portrait</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="23">
+                    <img src="img24.jpg" alt="Sardar Vallabhbhai Patel thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Sardar Vallabhbhai Patel</div>
+                        <div class="des">Leader</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="24">
+                    <img src="img25.jpg" alt="Swami Vivekananda thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Swami Vivekananda</div>
+                        <div class="des">Philosopher</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="25">
+                    <img src="img26.jpg" alt="Killua Zoldyck thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Killua Zoldyck</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="26">
+                    <img src="img27.jpg" alt="Charlie Chaplin thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Charlie Chaplin</div>
+                        <div class="des">Comedian</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="27">
+                    <img src="img28.jpg" alt="Daksh thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Daksh</div>
+                        <div class="des">Portrait</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="28">
+                    <img src="img29.jpg" alt="Mr. Bean thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Mr. Bean</div>
+                        <div class="des">Comedian</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="29">
+                    <img src="img30.jpg" alt="Jack Sparrow thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Jack Sparrow</div>
+                        <div class="des">Pirate</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="30">
+                    <img src="img31.jpg" alt="Mahatma Gandhi thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Mahatma Gandhi</div>
+                        <div class="des">Leader</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="31">
+                    <img src="img32.jpg" alt="Sukuna thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Sukuna</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="32">
+                    <img src="img33.jpg" alt="Eren Yeager thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Eren Yeager</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="33">
+                    <img src="img34.jpg" alt="Kakashi Hatake thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Kakashi Hatake</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="34">
+                    <img src="img35.jpg" alt="Thomas Shelby thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Thomas Shelby</div>
+                        <div class="des">Boss</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="35">
+                    <img src="img36.jpg" alt="Naruto Uzumaki thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Naruto Uzumaki</div>
+                        <div class="des">Anime</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="36">
+                    <img src="img37.jpg" alt="Shinchan thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Shinchan</div>
+                        <div class="des">Cartoon</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="37">
+                    <img src="img38.jpg" alt="Card Tattoo thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Card Tattoo</div>
+                        <div class="des">Tattoo</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="38">
+                    <img src="img39.jpg" alt="APJ Abdul Kalam thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">APJ Abdul Kalam</div>
+                        <div class="des">Scientist</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="39">
+                    <img src="img40.jpg" alt="Tony Stark thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Tony Stark</div>
+                        <div class="des">Superhero</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="40">
+                    <img src="img41.jpg" alt="Vespa Scooter thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Vespa Scooter</div>
+                        <div class="des">Scooter</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="41">
+                    <img src="img42.jpg" alt="Skull and Owl Tattoo thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Skull and Owl Tattoo</div>
+                        <div class="des">Tattoo</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="42">
+                    <img src="img43.jpg" alt="Spider-Man thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Spider-Man</div>
+                        <div class="des">Superhero</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="43">
+                    <img src="img44.jpg" alt="Skull thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Skull</div>
+                        <div class="des">Gothic</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="44">
+                    <img src="img45.jpg" alt="Boy thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Boy</div>
+                        <div class="des">Portrait</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="45">
+                    <img src="img46.jpg" alt="Swan thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Swan</div>
+                        <div class="des">Nature</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="46">
+                    <img src="img47.jpg" alt="Ghost Mask - Simon Riley thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Ghost Mask - Simon Riley</div>
+                        <div class="des">Game Character</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="47">
+                    <img src="img48.jpg" alt="Nature Painting thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Nature Painting</div>
+                        <div class="des">Landscape</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="48">
+                    <img src="img49.jpg" alt="Cristiano Ronaldo thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Cristiano Ronaldo</div>
+                        <div class="des">Athlete</div>
+                    </div>
+                </div>
+                <div class="thumbnail-item" data-index="49">
+                    <img src="img50.jpg" alt="Subhash Chandra Bose thumbnail" loading="lazy">
+                    <div class="content">
+                        <div class="title">Subhash Chandra Bose</div>
+                        <div class="des">Patriot</div>
+                    </div>
+                </div>
+            </div>
+            <div class="arrows">
+                <button id="prev" aria-label="Previous slide"><</button>
+                <button id="next" aria-label="Next slide">></button>
+            </div>
+            <div class="time"></div>
+        </div>
+    </main>
+
+
+
+
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #0a0a23;
+    color: #00ffea;
+    font-family: 'Orbitron', sans-serif;
+    transition: background 0.5s ease, color 0.5s ease;
+    position: relative;
+}
+
+body.light-mode {
+    background: #e0e7ff;
+    color: #2d3436;
+}
+
+body.sepia-mode {
+    background: #f4ecd8;
+    color: #5c4b35;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0a0a23;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: opacity 0.5s ease;
+}
+
+body.light-mode .loader { background: #e0e7ff; }
+body.sepia-mode .loader { background: #f4ecd8; }
+
+.loader.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.spinner {
+    width: 4rem;
+    height: 4rem;
+    border: 4px solid #ff007a;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+body.light-mode .spinner { border-color: #3b82f6; }
+body.sepia-mode .spinner { border-color: #7c552f; }
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 3%;
+    background: rgba(10, 10, 35, 0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(0, 255, 234, 0.3);
+}
+
+body.light-mode header { background: rgba(255, 255, 255, 0.9); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); }
+body.sepia-mode header { background: rgba(244, 236, 216, 0.9); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); }
+
+.logo {
+    font-size: 2.8rem;
+    color: #ff007a;
+    font-weight: 700;
+    text-decoration: none;
+    text-shadow: 0 0 10px rgba(255, 0, 122, 0.5);
+    transition: transform 0.3s ease;
+}
+
+body.light-mode .logo { color: #3b82f6; text-shadow: none; }
+body.sepia-mode .logo { color: #7c552f; text-shadow: none; }
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    z-index: 101;
+}
+
+nav a {
+    font-size: 1.6rem;
+    color: #00ffea;
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+    text-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+}
+
+body.light-mode nav a { color: #2d3436; background: rgba(0, 0, 0, 0.05); text-shadow: none; }
+body.sepia-mode nav a { color: #5c4b35; background: rgba(0, 0, 0, 0.05); text-shadow: none; }
+
+nav a.active, nav a:hover {
+    color: #ffffff;
+    background: #9b59b6;
+    box-shadow: 0 0 15px rgba(155, 89, 182, 0.5);
+}
+
+body.light-mode nav a.active, body.light-mode nav a:hover { background: #3b82f6; box-shadow: 0 0 15px rgba(59, 130, 246, 0.5); }
+body.sepia-mode nav a.active, body.sepia-mode nav a:hover { background: #9a3412; box-shadow: 0 0 15px rgba(154, 52, 18, 0.5); }
+
+.hamburger {
+    display: none;
+    font-size: 2.2rem;
+    cursor: pointer;
+    color: #ff007a;
+    transition: color 0.3s ease;
+    z-index: 102;
+}
+
+body.light-mode .hamburger { color: #3b82f6; }
+body.sepia-mode .hamburger { color: #7c552f; }
+
+.theme-toggle {
+    font-size: 2rem;
+    cursor: pointer;
+    color: #ff007a;
+    transition: color 0.3s ease;
+    z-index: 102;
+}
+
+body.light-mode .theme-toggle { color: #3b82f6; }
+body.sepia-mode .theme-toggle { color: #7c552f; }
+
+.theme-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: rgba(10, 10, 35, 0.9);
+    border-radius: 8px;
+    padding: 0.8rem;
+    box-shadow: 0 5px 15px rgba(0, 255, 234, 0.3);
+    z-index: 101;
+}
+
+body.light-mode .theme-menu { background: rgba(255, 255, 255, 0.9); box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); }
+body.sepia-mode .theme-menu { background: rgba(244, 236, 216, 0.9); box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); }
+
+.theme-menu.active {
+    display: block;
+}
+
+.theme-menu button {
+    display: block;
+    background: none;
+    border: none;
+    color: #00ffea;
+    font-size: 1.4rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+body.light-mode .theme-menu button { color: #2d3436; }
+body.sepia-mode .theme-menu button { color: #5c4b35; }
+
+.theme-menu button:hover {
+    background: #ff007a;
+    color: #ffffff;
+}
+
+body.light-mode .theme-menu button:hover { background: #3b82f6; }
+body.sepia-mode .theme-menu button:hover { background: #9a3412; }
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    transition: opacity 0.3s ease;
+}
+
+.nav-overlay.active {
+    display: block;
+}
+
+.carousel {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.carousel .list {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel .list .item {
+    min-width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    opacity: 0;
+}
+
+.carousel .list .item.active {
+    display: block;
+    opacity: 1;
+    z-index: 1;
+}
+
+.carousel .list .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+    transition: filter 0.3s ease;
+}
+
+body.light-mode .carousel .list .item img { filter: brightness(1); }
+body.sepia-mode .carousel .list .item img { filter: sepia(0.5); }
+
+.carousel .list .item .content {
+    position: absolute;
+    top: 10%;
+    width: 50%;
+    max-width: 60rem;
+    left: 10%;
+    transform: translateX(0);
+    padding: 1rem;
+    box-sizing: border-box;
+    background: rgba(10, 10, 35, 0.7);
+    backdrop-filter: blur(5px);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 0, 122, 0.3);
+    text-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+}
+
+body.light-mode .carousel .list .item .content { 
+    background: rgba(255, 255, 255, 0.7); 
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.3); 
+    text-shadow: none; 
+}
+body.sepia-mode .carousel .list .item .content { 
+    background: rgba(244, 236, 216, 0.7); 
+    box-shadow: 0 0 10px rgba(124, 85, 47, 0.3); 
+    text-shadow: none; 
+}
+
+.carousel .list .item .content .author {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 0.5rem;
+    color: #ff007a;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+body.light-mode .carousel .list .item .content .author { color: #3b82f6; }
+body.sepia-mode .carousel .list .item .content .author { color: #7c552f; }
+
+.carousel .list .item .content .title {
+    font-size: 5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #f1683a;
+    position: relative;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+body.light-mode .carousel .list .item .content .title { color: #3b82f6; }
+body.sepia-mode .carousel .list .item .content .title { color: #7c552f; }
+
+.carousel .list .item .content .title.glitch::before,
+.carousel .list .item .content .title.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel .list .item .content .title.glitch::before {
+    color: #ff007a;
+    animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both infinite;
+    clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
+}
+
+body.light-mode .carousel .list .item .content .title.glitch::before { color: #3b82f6; }
+body.sepia-mode .carousel .list .item .content .title.glitch::before { color: #9a3412; }
+
+.carousel .list .item .content .title.glitch::after {
+    color: #00ffea;
+    animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) reverse both infinite;
+    clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
+}
+
+body.light-mode .carousel .list .item .content .title.glitch::after { color: #10b981; }
+body.sepia-mode .carousel .list .item .content .title.glitch::after { color: #d97706; }
+
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+}
+
+.carousel .list .item .content .des {
+    font-size: 1.6rem;
+    margin-top: 1rem;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.thumbnail {
+    position: absolute;
+    bottom: 5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    display: flex;
+    gap: 2rem;
+    z-index: 100;
+}
+
+.thumbnail .thumbnail-item {
+    width: 15rem;
+    height: 22rem;
+    flex-shrink: 0;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.thumbnail .thumbnail-item:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.thumbnail .thumbnail-item.active {
+    border: 2px solid #ff007a;
+    opacity: 1;
+}
+
+body.light-mode .thumbnail .thumbnail-item.active { border-color: #3b82f6; }
+body.sepia-mode .thumbnail .thumbnail-item.active { border-color: #7c552f; }
+
+.thumbnail .thumbnail-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 255, 234, 0.3);
+}
+
+body.light-mode .thumbnail .thumbnail-item img { box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); }
+body.sepia-mode .thumbnail .thumbnail-item img { box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); }
+
+.thumbnail .thumbnail-item .content {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    text-align: center;
+}
+
+.thumbnail .thumbnail-item .content .title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #00ffea;
+}
+
+body.light-mode .thumbnail .thumbnail-item .content .title { color: #2d3436; }
+body.sepia-mode .thumbnail .thumbnail-item .content .title { color: #5c4b35; }
+
+.thumbnail .thumbnail-item .content .des {
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+body.light-mode .thumbnail .thumbnail-item .content .des { color: #2d3436; }
+body.sepia-mode .thumbnail .thumbnail-item .content .des { color: #5c4b35; }
+
+.arrows {
+    position: absolute;
+    top: 80%;
+    right: 5%;
+    width: 30rem;
+    max-width: 30%;
+    display: flex;
+    gap: 1rem;
+    z-index: 100;
+}
+
+.arrows button {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background: #ff007a;
+    border: none;
+    font-size: 2rem;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 0, 122, 0.5);
+}
+
+body.light-mode .arrows button { background: #3b82f6; box-shadow: 0 0 10px rgba(59, 130, 246, 0.5); }
+body.sepia-mode .arrows button { background: #7c552f; box-shadow: 0 0 10px rgba(124, 85, 47, 0.5); }
+
+.arrows button:hover {
+    background: #f8db33;
+    color: #000000;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(248, 219, 51, 0.5);
+}
+
+body.light-mode .arrows button:hover { background: #f97316; box-shadow: 0 0 20px rgba(249, 115, 22, 0.5); }
+body.sepia-mode .arrows button:hover { background: #d97706; box-shadow: 0 0 20px rgba(217, 119, 6, 0.5); }
+
+.arrows button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.time {
+    width: 0;
+    height: 0.2rem;
+    background: #ff007a;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+body.light-mode .time { background: #3b82f6; }
+body.sepia-mode .time { background: #7c552f; }
+
+@media (max-width: 995px) {
+    .carousel .list .item .content {
+        width: 80%;
+        max-width: 80%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 1rem;
+        top: 5%;
+    }
+
+    .carousel .list .item .content .title {
+        font-size: 3rem;
+    }
+
+    .carousel .list .item .content .author {
+        font-size: 1.4rem;
+        letter-spacing: 0.3rem;
+    }
+
+    .carousel .list .item .content .des {
+        font-size: 1.4rem;
+    }
+
+    .thumbnail {
+        display: none;
+    }
+
+    .arrows {
+        top: 85%;
+        right: 50%;
+        transform: translateX(50%);
+        max-width: 50%;
+    }
+
+    nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(10, 10, 35, 0.95);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        transition: opacity 0.3s ease, transform 0.3s ease;
+        transform: translateY(-100%);
+        opacity: 0;
+        z-index: 101;
+    }
+
+    nav.active {
+        display: flex;
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    body.light-mode nav { background: rgba(255, 255, 255, 0.95); }
+    body.sepia-mode nav { background: rgba(244, 236, 216, 0.95); }
+
+    nav a {
+        font-size: 2.2rem;
+        margin: 1.5rem 0;
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .theme-menu {
+        position: static;
+        background: none;
+        box-shadow: none;
+        padding: 1rem 0;
+    }
+
+    .theme-menu.active {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .theme-menu button {
+        font-size: 1.8rem;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel .list .item .content .title {
+        font-size: 2.4rem;
+    }
+
+    .carousel .list .item .content .author {
+        font-size: 1.2rem;
+    }
+
+    .carousel .list .item .content .des {
+        font-size: 1.2rem;
+    }
+
+    .arrows button {
+        width: 3.5rem;
+        height: 3.5rem;
+        font-size: 1.8rem;
+    }
+}
+
+nav a:focus, .arrows button:focus, .thumbnail .thumbnail-item:focus {
+    outline: 2px solid #ff007a;
+    outline-offset: 2px;
+}
+
+body.light-mode :focus { outline-color: #3b82f6; }
+body.sepia-mode :focus { outline-color: #7c552f; }
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script >
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Particles.js configuration
+    particlesJS('particles-js', {
+        particles: {
+            number: { value: 80, density: { enable: true, value_area: 800 } },
+            color: { value: '#ff007a' },
+            shape: { type: 'circle' },
+            opacity: { value: 0.5, random: true },
+            size: { value: 3, random: true },
+            line_linked: { enable: true, distance: 150, color: '#00ffea', opacity: 0.4, width: 1 },
+            move: { enable: true, speed: 2, direction: 'none', random: false }
+        },
+        interactivity: {
+            detect_on: 'canvas',
+            events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: true, mode: 'push' } },
+            modes: { repulse: { distance: 100 }, push: { particles_nb: 4 } }
+        }
+    });
+
+    // Load saved theme
+    const savedTheme = localStorage.getItem('theme') || 'default';
+    document.body.classList.add(`${savedTheme}-mode`);
+
+    // Hide loader and show initial slide
+    setTimeout(() => {
+        const loader = document.querySelector('.loader');
+        if (loader) loader.classList.add('hidden');
+        showSlide(0);
+    }, 800);
+
+    // Navigation and theme menu
+    const nav = document.querySelector('nav');
+    const hamburger = document.getElementById('hamburger');
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeMenu = document.getElementById('theme-menu');
+    const navOverlay = document.getElementById('nav-overlay');
+
+    function closeAllMenus() {
+        if (nav) {
+            nav.classList.remove('active');
+            if (hamburger) {
+                hamburger.classList.add('fa-bars');
+                hamburger.classList.remove('fa-times');
+                hamburger.setAttribute('aria-expanded', 'false');
+            }
+        }
+        if (themeMenu) themeMenu.classList.remove('active');
+        if (navOverlay) navOverlay.classList.remove('active');
+    }
+
+    if (hamburger && nav && navOverlay) {
+        hamburger.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const isNavActive = nav.classList.contains('active');
+            nav.classList.toggle('active', !isNavActive);
+            navOverlay.classList.toggle('active', !isNavActive);
+            hamburger.classList.toggle('fa-bars', isNavActive);
+            hamburger.classList.toggle('fa-times', !isNavActive);
+            hamburger.setAttribute('aria-expanded', !isNavActive);
+            if (themeMenu) themeMenu.classList.remove('active');
+        });
+    }
+
+    if (themeToggle && themeMenu && navOverlay) {
+        themeToggle.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const isThemeMenuActive = themeMenu.classList.contains('active');
+            themeMenu.classList.toggle('active', !isThemeMenuActive);
+            navOverlay.classList.toggle('active', !isThemeMenuActive);
+            if (nav) {
+                nav.classList.remove('active');
+                if (hamburger) {
+                    hamburger.classList.add('fa-bars');
+                    hamburger.classList.remove('fa-times');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                }
+            }
+        });
+    }
+
+    if (navOverlay) {
+        ['click', 'touchstart'].forEach(eventType => {
+            navOverlay.addEventListener(eventType, (event) => {
+                event.stopPropagation();
+                closeAllMenus();
+            });
+        });
+    }
+
+    if (nav) {
+        nav.addEventListener('click', (event) => {
+            event.stopPropagation();
+        });
+        nav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeAllMenus);
+        });
+    }
+
+    if (themeMenu) {
+        themeMenu.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const theme = event.target.dataset.theme;
+            if (theme) {
+                document.body.classList.remove('default-mode', 'light-mode', 'sepia-mode');
+                document.body.classList.add(`${theme}-mode`);
+                localStorage.setItem('theme', theme);
+                updateParticlesTheme(theme);
+                closeAllMenus();
+            }
+        });
+    }
+
+    function updateParticlesTheme(theme) {
+        const particles = window.pJSDom?.[0]?.particles;
+        if (!particles) return;
+        if (theme === 'light') {
+            particles.color.value = '#3b82f6';
+            particles.line_linked.color = '#2d3436';
+        } else if (theme === 'sepia') {
+            particles.color.value = '#7c552f';
+            particles.line_linked.color = '#5c4b35';
+        } else {
+            particles.color.value = '#ff007a';
+            particles.line_linked.color = '#00ffea';
+        }
+        particlesJS.load('particles-js', particles, null);
+    }
+
+    // Carousel functionality
+    const nextBtn = document.getElementById('next');
+    const prevBtn = document.getElementById('prev');
+    const carousel = document.querySelector('.carousel');
+    const listItems = document.querySelectorAll('.carousel .list .item');
+    const thumbnails = document.querySelectorAll('.carousel .thumbnail .thumbnail-item');
+    const timeBar = document.querySelector('.time');
+    let currentIndex = 0;
+    let isAnimating = false;
+    const autoSlideInterval = 5000;
+    let autoSlide;
+
+    function showSlide(index) {
+        if (isAnimating) return;
+        isAnimating = true;
+
+        // Normalize index
+        index = (index + listItems.length) % listItems.length;
+        if (index < 0) index = listItems.length - 1;
+        currentIndex = index;
+
+        // Update active item
+        listItems.forEach((item, i) => {
+            item.classList.toggle('active', i === index);
+            item.setAttribute('aria-hidden', i !== index);
+        });
+
+        // Update active thumbnail
+        thumbnails.forEach((thumbnail, i) => {
+            thumbnail.classList.toggle('active', i === index);
+            thumbnail.setAttribute('aria-selected', i === index);
+        });
+
+        // GSAP animations for content
+        const activeItem = listItems[index];
+        const contentElements = activeItem.querySelectorAll('.content .author, .content .title, .content .des');
+        gsap.fromTo(contentElements, 
+            { opacity: 0, y: 20 }, 
+            { 
+                opacity: 1, 
+                y: 0, 
+                duration: 0.5, 
+                stagger: 0.1, 
+                ease: 'power2.out', 
+                onComplete: () => {
+                    isAnimating = false;
+                }
+            }
+        );
+
+        // Update time bar animation
+        if (timeBar) {
+            gsap.killTweensOf(timeBar);
+            timeBar.style.width = '0';
+            gsap.to(timeBar, {
+                width: '100%',
+                duration: autoSlideInterval / 1000,
+                ease: 'linear',
+                onComplete: () => {
+                    if (!isAnimating) showSlide(currentIndex + 1);
+                }
+            });
+        }
+
+        // Update button states
+        if (prevBtn) prevBtn.disabled = index === 0;
+        if (nextBtn) nextBtn.disabled = index === listItems.length - 1;
+    }
+
+    // Event listeners for navigation buttons
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            if (!isAnimating) {
+                clearInterval(autoSlide);
+                showSlide(currentIndex + 1);
+                startAutoSlide();
+            }
+        });
+    }
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            if (!isAnimating) {
+                clearInterval(autoSlide);
+                showSlide(currentIndex - 1);
+                startAutoSlide();
+            }
+        });
+    }
+
+    // Thumbnail click events
+    thumbnails.forEach((thumbnail, index) => {
+        thumbnail.addEventListener('click', () => {
+            if (!isAnimating && index !== currentIndex) {
+                clearInterval(autoSlide);
+                showSlide(index);
+                startAutoSlide();
+            }
+        });
+    });
+
+    // Auto slide functionality
+    function startAutoSlide() {
+        clearInterval(autoSlide);
+        autoSlide = setInterval(() => {
+            showSlide(currentIndex + 1);
+        }, autoSlideInterval);
+    }
+
+    // Pause auto-slide on hover
+    if (carousel) {
+        carousel.addEventListener('mouseenter', () => clearInterval(autoSlide));
+        carousel.addEventListener('mouseleave', startAutoSlide);
+    }
+
+    // Start auto-slide
+    startAutoSlide();
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight' && !isAnimating) {
+            clearInterval(autoSlide);
+            showSlide(currentIndex + 1);
+            startAutoSlide();
+        } else if (event.key === 'ArrowLeft' && !isAnimating) {
+            clearInterval(autoSlide);
+            showSlide(currentIndex - 1);
+            startAutoSlide();
+        } else if (event.key === 'Escape') {
+            closeAllMenus();
+        }
+    });
+});
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
